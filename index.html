@@ -1,1 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Experience comfort and luxury at Haven Crest Hotel. Explore our rooms, facilities and services.">
+  <title>Haven Crest Hotel | Comfort & Luxury</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <a href="#home" class="logo">HAVEN <span>CREST</span></a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="nav" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="#booking" class="nav-button">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO HAVEN CREST</p>
+        <h1>Experience Comfort. Discover Luxury.</h1>
+        <p>
+          Your perfect destination for relaxation,
+          exceptional hospitality and memorable stays.
+        </p>
+        <a href="#rooms" class="primary-button">Explore Our Rooms</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="section-image about-image"></div>
+
+      <div class="section-content">
+        <p class="eyebrow">ABOUT US</p>
+        <h2>A Stay Worth Remembering</h2>
+        <p>
+          At Haven Crest Hotel, we believe every guest
+          deserves comfort, quality service and a peaceful
+          environment.
+        </p>
+        <p>
+          Whether you are travelling for business or
+          leisure, our hotel offers a welcoming experience
+          designed around your needs.
+        </p>
+        <a href="#contact" class="text-link">Get in Touch →</a>
+      </div>
+    </section>
+
+    <!-- Rooms -->
+    <section class="section rooms" id="rooms">
+      <div class="section-heading">
+        <p class="eyebrow">ACCOMMODATION</p>
+        <h2>Our Rooms & Suites</h2>
+        <p>Find a comfortable space for your next stay.</p>
+      </div>
+
+      <div class="room-grid">
+        <article class="room-card">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900"
+            alt="Elegant standard hotel room">
+          <div class="room-info">
+            <h3>Standard Room</h3>
+            <p>A relaxing room with essential modern comforts.</p>
+            <a href="#booking">Enquire Now →</a>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=900"
+            alt="Beautiful deluxe hotel room">
+          <div class="room-info">
+            <h3>Deluxe Room</h3>
+            <p>Extra space and comfort for a special stay.</p>
+            <a href="#booking">Enquire Now →</a>
+          </div>
+        </article>
+
+        <article class="room-card">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900"
+            alt="Luxury hotel suite">
+          <div class="room-info">
+            <h3>Luxury Suite</h3>
+            <p>An elevated accommodation experience.</p>
+            <a href="#booking">Enquire Now →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class="section facilities" id="facilities">
+      <div class="section-heading">
+        <p class="eyebrow">OUR SERVICES</p>
+        <h2>Designed For Your Comfort</h2>
+      </div>
+
+      <div class="facility-grid">
+        <article class="facility">
+          <span>✦</span>
+          <h3>Fine Dining</h3>
+          <p>Enjoy a welcoming dining experience.</p>
+        </article>
+
+        <article class="facility">
+          <span>⌁</span>
+          <h3>Swimming Pool</h3>
+          <p>Relax and unwind in our pool area.</p>
+        </article>
+
+        <article class="facility">
+          <span>✧</span>
+          <h3>Free Wi-Fi</h3>
+          <p>Stay connected throughout your visit.</p>
+        </article>
+
+        <article class="facility">
+          <span>♧</span>
+          <h3>Room Service</h3>
+          <p>Enjoy convenience during your stay.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">GALLERY</p>
+        <h2>A Glimpse Of Haven Crest</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900"
+          alt="Hotel exterior and pool">
+        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=900"
+          alt="Comfortable hotel bedroom">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900"
+          alt="Hotel swimming pool">
+      </div>
+    </section>
+
+    <!-- Booking enquiry -->
+    <section class="section booking" id="booking">
+      <div class="section-heading">
+        <p class="eyebrow">RESERVATIONS</p>
+        <h2>Plan Your Stay</h2>
+        <p>Send us an enquiry about your preferred stay.</p>
+      </div>
+
+      <form id="bookingForm">
+        <label for="guestName">Full Name</label>
+        <input type="text" id="guestName" required
+          placeholder="Enter your name">
+
+        <label for="guestEmail">Email Address</label>
+        <input type="email" id="guestEmail" required
+          placeholder="Enter your email">
+
+        <label for="roomType">Room Type</label>
+        <select id="roomType" required>
+          <option value="">Choose a room</option>
+          <option>Standard Room</option>
+          <option>Deluxe Room</option>
+          <option>Luxury Suite</option>
+        </select>
+
+        <label for="checkIn">Check-in Date</label>
+        <input type="date" id="checkIn" required>
+
+        <button type="submit" class="primary-button">
+          Send Enquiry
+        </button>
+
+        <p id="formMessage" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <p class="eyebrow">CONTACT US</p>
+      <h2>We'd Love To Hear From You</h2>
+      <p>Email: info@havencrest.example</p>
+      <p>Phone: +234 000 000 0000</p>
+      <p>Location: Your Hotel Address, Nigeria</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Haven Crest Hotel. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
 
